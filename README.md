@@ -30,7 +30,7 @@ exact-content compliance review, but it cannot fund, publish or dispatch a real 
 Requirements: Node.js 20+.
 
 ```bash
-git clone https://github.com/humanleg-ai/humanleg.git
+git clone https://github.com/HumanlegAiProject/humanleg.git
 cd humanleg
 npm install
 npm run build

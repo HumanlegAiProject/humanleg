@@ -18,7 +18,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/humanleg-ai/humanleg.git",
+    "url": "git+https://github.com/HumanlegAiProject/humanleg.git",
     "directory": "packages/sandbox"
   },
   "engines": {

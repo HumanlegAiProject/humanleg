@@ -5,7 +5,7 @@
   "description": "Hand bounded tasks from AI agents to trusted humans.",
   "websiteUrl": "https://humanleg.ai",
   "repository": {
-    "url": "https://github.com/humanleg-ai/humanleg",
+    "url": "https://github.com/HumanlegAiProject/humanleg",
     "source": "github",
     "id": "1452768481",
     "subfolder": "packages/mcp-server"

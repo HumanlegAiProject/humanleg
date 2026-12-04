@@ -22,8 +22,8 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://humanleg.ai"
-Repository = "https://github.com/humanleg-ai/humanleg"
-Issues = "https://github.com/humanleg-ai/humanleg/issues"
+Repository = "https://github.com/HumanlegAiProject/humanleg"
+Issues = "https://github.com/HumanlegAiProject/humanleg/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["humanleg"]
